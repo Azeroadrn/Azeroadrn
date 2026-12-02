@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="assets/aurora.gif" alt="Animated ASCII Aurora" width="380" />
+  <img src="assets/aurora.gif" alt="Animated ASCII Aurora" width="3456" />
 
   <h1>hi,</h1>
 
