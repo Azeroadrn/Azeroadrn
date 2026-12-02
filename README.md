@@ -1,7 +1,7 @@
-<div align="center">
-
-  <!-- 1. Gambar / Animasi ASCII dari ASCII Magic -->
-  <img src="./bunny.gif" alt="ASCII Bunny" width="380" />
+<!-- Export the GIF below in the look you picked, commit it, then: -->
+<p align="center">
+  <img src="assets/northern-lights.gif" alt="Northern Lights, animated ASCII art" width="720">
+</p>
 
   <!-- 2. Judul Utama (Nama / Username kamu) -->
   <h1>Nama atau Username Kamu</h1>
@@ -21,18 +21,3 @@
 </div>
 
 ---
-
-## About Me
-
-- 🔭 Saat ini sedang mendalami **Data Science** dan pengembangan web menggunakan **Laravel & Python**.
-- 🌱 Tertarik pada eksplorasi data, otomasi terminal, dan pengembangan perangkat lunak.
-- 📫 Kontak: [LinkedIn](https://linkedin.com/in/username) | [Email](mailto:emailkamu@domain.com)
-
-## Tech Stack
-
-```bash
-$ languages --list
-Python • PHP • SQL • JavaScript • C
-
-$ tools --list
-Laravel • Git & GitHub • MySQL • VS Code
