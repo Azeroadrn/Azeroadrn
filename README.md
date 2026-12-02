@@ -2,13 +2,7 @@
 
   <img src="assets/aurora.gif" alt="Animated ASCII Aurora" width="380" />
 
-  <h1>Daffa Adriansyah (@Azeroadrn)</h1>
-
-  <p>
-    <img src="https://img.shields.io/badge/major-S1_Sains_Data-blue?style=flat-square" alt="Major: S1 Sains Data" />
-    <img src="https://img.shields.io/badge/campus-UPN_Veteran_Jakarta-brightgreen?style=flat-square" alt="Campus: UPN Veteran Jakarta" />
-    <img src="https://img.shields.io/badge/focus-Data_Science_%26_Web_Dev-orange?style=flat-square" alt="Focus: Data Science & Web Dev" />
-  </p>
+  <h1>hi,</h1>
 
   <p>
     Exploring data science, web engineering, and clean collaborative workflows.
