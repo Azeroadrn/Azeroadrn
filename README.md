@@ -5,7 +5,7 @@
   <h1>hi,</h1>
 
   <p>
-    Exploring data science, web engineering, and clean collaborative workflows.
+    Exploring data science and everything else.
   </p>
 
   <p>
