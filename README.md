@@ -1,10 +1,10 @@
 <!-- Export the GIF below in the look you picked, commit it, then: -->
 <p align="center">
-  <img src="assets/northern-lights.gif" alt="Northern Lights, animated ASCII art" width="720">
+  <img src="D:\Downloads\Github\Azeroadrn\Assets\aurora.gif" alt="Northern Lights, animated ASCII art" width="720">
 </p>
 
   <!-- 2. Judul Utama (Nama / Username kamu) -->
-  <h1>Nama atau Username Kamu</h1>
+  <h1>Hi</h1>
 
   <!-- 3. Deretan Badge (Bisa disesuaikan warna & teksnya via shields.io) -->
   <p>
