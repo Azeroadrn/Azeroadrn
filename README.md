@@ -1,6 +1,10 @@
 <div align="center">
 
+<<<<<<< HEAD
   <img src="assets\northern-lights-1920x1080" alt="Animated ASCII Aurora" width="3456" />
+=======
+  <img src="assets/aurora.gif" alt="Animated ASCII Aurora" width="3456" />
+>>>>>>> 2dd93beee3dd30592df312f9577cfc35567bafa8
 
   <h1>hi,</h1>
 
