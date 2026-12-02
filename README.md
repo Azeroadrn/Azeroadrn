@@ -17,9 +17,3 @@
 
 ---
 
-## Tech Stack & Tools
-
-```text
-Languages : Python | PHP | SQL | JavaScript | C
-Tools     : Laravel | MySQL | Git & GitHub | VS Code
-```
