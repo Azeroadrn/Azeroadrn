@@ -1,17 +1,11 @@
 <div align="center">
 
-  <img src="assets/aurora.gif" alt="Animated ASCII Aurora" width="380" />
+  <img src="assets\northern-lights-1920x1080" alt="Animated ASCII Aurora" width="3456" />
 
-  <h1>Daffa Adriansyah (@Azeroadrn)</h1>
-
-  <p>
-    <img src="https://img.shields.io/badge/major-S1_Sains_Data-blue?style=flat-square" alt="Major: S1 Sains Data" />
-    <img src="https://img.shields.io/badge/campus-UPN_Veteran_Jakarta-brightgreen?style=flat-square" alt="Campus: UPN Veteran Jakarta" />
-    <img src="https://img.shields.io/badge/focus-Data_Science_%26_Web_Dev-orange?style=flat-square" alt="Focus: Data Science & Web Dev" />
-  </p>
+  <h1>hi,</h1>
 
   <p>
-    Exploring data science, web engineering, and clean collaborative workflows.
+    Exploring data science and everything else.
   </p>
 
   <p>
@@ -23,9 +17,3 @@
 
 ---
 
-## Tech Stack & Tools
-
-```text
-Languages : Python | PHP | SQL | JavaScript | C
-Tools     : Laravel | MySQL | Git & GitHub | VS Code
-```
