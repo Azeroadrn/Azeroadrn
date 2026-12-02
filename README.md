@@ -1,16 +1,22 @@
-## Hi there 👋
+<div align="center">
+  <img src="./banner.svg" alt="Banner Profil" />
+</div>
 
-<!--
-**Azeroadrn/Azeroadrn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<table>
+  <tr>
+    <td width="40%" align="center">
+      <img src="./bunny.gif" alt="ASCII Bunny" width="240" />
+    </td>
+    <td width="60%">
 
-Here are some ideas to get you started:
+```bash
+$ whoami
+username — Mahasiswa & Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+$ cat bio.txt
+- Fokus: Data Science & Web Development
+- Tech Stack: Python, PHP (Laravel), MySQL, Git
+- Kampus: UPN Veteran Jakarta
+
+$ ls contact/
+[github.com/username](https://github.com/username)  |  [linkedin.com/in/username](https://linkedin.com/in/username)
