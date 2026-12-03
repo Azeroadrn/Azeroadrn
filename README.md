@@ -5,7 +5,7 @@
   <h1>hi,</h1>
 
   <p>
-    Exploring data science and everything else.
+    Exploring Data Science and how the whole world works.
   </p>
 
   <p>
